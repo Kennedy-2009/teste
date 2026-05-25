@@ -1,0 +1,11 @@
+# Teste
+
+- item 1
+- item 2
+- item 3
+
+**destaque**
+*itálico*
+
+|coluna1| coluna2|
+|---|---|
